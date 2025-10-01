@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Experiência BMW i3 — Test Drive Elétrico em Lisboa/Oeiras/Sintra</title>
+  <meta name="description" content="Testa um BMW i3 elétrico em Lisboa/Oeiras/Sintra. Experiência de 1h (30min a conduzir) ou meio dia. Explicação de autonomia, carregamento e custos reais." />
+  <meta property="og:title" content="Experiência BMW i3 — Test Drive Elétrico" />
+  <meta property="og:description" content="1h (30min a conduzir) ou meio dia. Aprende tudo sobre autonomia, carregamento e custos reais." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/i3-hero.jpg" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css">
+  
+  <style>
+    :root{
+      --bg:#0b0c10;--card:#111217;--muted:#9aa3af;--text:#e5e7eb;--brand:#0ea5e9;--brand-2:#38bdf8;--ok:#22c55e;--danger:#ef4444;
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:linear-gradient(180deg,#0b0c10,#0b0c10 60%,#0f172a);color:var(--text);font:400 16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,"Helvetica Neue",Arial}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block;border-radius:12px}
+    .container{width:min(1100px,92vw);margin-inline:auto}
+    .btn{display:inline-flex;align-items:center;gap:.6rem;padding:.9rem 1.1rem;border-radius:14px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#04131a;font-weight:700;box-shadow:0 10px 24px rgba(14,165,233,.25);transition:transform .15s ease,box-shadow .15s ease}
+    .btn:hover{transform:translateY(-1px);box-shadow:0 14px 26px rgba(14,165,233,.35)}
+    .btn.ghost{background:transparent;border:1px solid #1f2937;color:var(--text)}
+    header.hero{padding:64px 0 32px;position:relative;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+    h1{font-size:clamp(28px,4.4vw,48px);line-height:1.1;margin:0 0 10px}
+    .lead{color:#cbd5e1;font-size:clamp(16px,2.2vw,18px);margin:0 0 22px}
+    .pill{display:inline-flex;gap:.5rem;align-items:center;padding:.4rem .7rem;border-radius:999px;background:#0b2530;color:#96e5ff;border:1px solid #123544;font-weight:600;font-size:.9rem}
+    .kpis{display:flex;gap:20px;flex-wrap:wrap;margin:18px 0 0}
+    .kpi{background:rgba(255,255,255,.04);border:1px solid #1f2937;padding:14px 16px;border-radius:14px}
+    section{padding:40px 0}
+    .card{background:var(--card);border:1px solid #1f2937;border-radius:var(--radius);padding:22px}
+    .grid{display:grid;gap:20px}
+    .grid.two{grid-template-columns:repeat(2,1fr)}
+    .grid.three{grid-template-columns:repeat(3,1fr)}
+    @media (max-width:880px){.hero-grid{grid-template-columns:1fr}.grid.two,.grid.three{grid-template-columns:1fr}}
+    h2{font-size:clamp(22px,3.2vw,32px);margin:0 0 16px}
+    .muted{color:var(--muted)}
+    ul.clean{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+    .tick{display:flex;gap:10px}
+    .tick:before{content:"✓";color:var(--ok);font-weight:900}
+    .price{font-size:28px;font-weight:800}
+    .badge{font-size:.75rem;color:#a5f3fc;border:1px solid #164e63;background:#082f49;padding:.25rem .5rem;border-radius:999px}
+    .gallery img{aspect-ratio:16/10;object-fit:cover}
+    footer{padding:40px 0 64px;color:#94a3b8}
+    .faq summary{cursor:pointer;font-weight:700}
+    .faq .card{padding:18px}
+    .floating-cta{position:fixed;inset:auto 18px 18px auto;z-index:9}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="pill">BMW i3 • Test Drive Elétrico</span>
+        <h1>Experimenta o <em>BMW i3</em> em Lisboa/Oeiras/Sintra</h1>
+        <p class="lead">1 hora com <strong>30 minutos a conduzir</strong> + demonstração guiada. Aprende sobre autonomia, carregamentos e custos reais. Também disponível <strong>meio dia</strong> sozinho com o i3.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn" href="#reserva">Reservar agora</a>
+          <a class="btn ghost" href="#precos">Ver preços</a>
+        </div>
+        <div class="kpis">
+          <div class="kpi">Seguro & termo simples incluídos</div>
+          <div class="kpi">Cidade + AE (trajeto real)</div>
+          <div class="kpi">Explicação de apps & cabos</div>
+        </div>
+      </div>
+      <div>
+        <img src="images/i3-hero.jpeg" alt="Vista 3/4 de um BMW i3 (Fotos do veículo na secção Galeria)" />
+      </div>
+    </div>
+  </header>
+
+  <section id="sobre">
+    <div class="container grid two">
+      <div class="card">
+        <h2>Como funciona</h2>
+        <ul class="clean">
+          <li class="tick">Escolhes a experiência: 1h (30 min a conduzir) ou meio dia.</li>
+          <li class="tick">Assinamos um termo simples antes de começar.</li>
+          <li class="tick">Percurso em cidade e via rápida/auto-estrada.</li>
+          <li class="tick">Explico autonomia, carregamentos e custos reais.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>O carro</h2>
+        <p class="muted">BMW i3 elétrico (automático). Compacto, ágil e icónico — perfeito para perceber a vida com um EV.</p>
+        <ul class="clean">
+          <li class="tick">Ligação CCS/Type2 • cabos incluídos</li>
+          <li class="tick">iDrive com navegação</li>
+          <li class="tick">Regeneração e modos de condução</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="precos">
+    <div class="container">
+      <h2>Preços & opções</h2>
+      <div class="grid three">
+        <div class="card">
+          <div class="badge">Popular</div>
+          <h3>Experiência 1 hora</h3>
+          <p class="muted">30 minutos a conduzir + 30 minutos de demonstração guiada.</p>
+          <p class="price">50€</p>
+          <a class="btn" href="#reserva">Reservar</a>
+        </div>
+        <div class="card">
+          <h3>Meio dia (4 horas)</h3>
+          <p class="muted">Ficas sozinho com o i3 para viver a experiência completa.</p>
+          <p class="price">100€</p>
+          <a class="btn" href="#reserva">Reservar</a>
+        </div>
+        <div class="card">
+          <h3>Pacote Duplo (em breve)</h3>
+          <p class="muted">i3 + sessão passageiro no i4/Seal na mesma tarde.</p>
+          <p class="price">—</p>
+          <a class="btn ghost" href="#contacto">Perguntar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeria">
+    <div class="container">
+      <h2>Galeria</h2>
+      <div class="grid three gallery">
+        <a href="images/i3-exterior-front.jpeg" data-lightbox="galeria" data-title="BMW i3 vista de frente">
+          <img src="images/i3-exterior-front.jpeg" alt="BMW i3 vista de frente">
+        </a>
+        <a href="images/i3-exterior-side.jpeg" data-lightbox="galeria" data-title="BMW i3 vista lateral">
+          <img src="images/i3-exterior-side.jpeg" alt="BMW i3 vista lateral">
+        </a>
+        <a href="images/i3-interior-sidedash.jpeg" data-lightbox="galeria" data-title="BMW i3 interior parte da frente">
+          <img src="images/i3-interior-sidedash.jpeg" alt="BMW i3 interior parte da frente">
+        </a>
+        <a href="images/i3-exterior-back.jpeg" data-lightbox="galeria" data-title="BMW i3 vista traseira">
+          <img src="images/i3-exterior-back.jpeg" alt="BMW i3 vista traseira">
+        </a>
+        <a href="images/i3-interior-dash.jpeg" data-lightbox="galeria" data-title="BMW i3 interior dash">
+          <img src="images/i3-interior-dash.jpeg" alt="BMW i3 interior dash">
+        </a>
+        <a href="images/i3-interior-back.jpeg" data-lightbox="galeria" data-title="BMW i3 interior bancos de trás">
+          <img src="images/i3-interior-back.jpeg" alt="BMW i3 interior bancos de trás">
+        </a>
+      </div>      
+    </div>
+  </section>
+  
+
+  <section id="faq">
+    <div class="container grid two faq">
+      <div class="card">
+        <h2>Dúvidas frequentes</h2>
+        <details>
+          <summary>Posso conduzir sem acompanhamento?</summary>
+          <p>Na experiência de 1h conduzes 30 min acompanhado. O meio dia é sem acompanhamento.</p>
+        </details>
+        <details>
+          <summary>E o seguro?</summary>
+          <p>Usamos um termo de responsabilidade simples e regras claras de utilização. Podes trazer carta e CC.</p>
+        </details>
+        <details>
+          <summary>Onde é realizado?</summary>
+          <p>Zona de Oeiras/Lisboa/Sintra. Podemos combinar ponto de encontro perto de carregadores rápidos.</p>
+        </details>
+      </div>
+      <div class="card" id="reserva">
+        <h2>Reservar</h2>
+        <p>Fala comigo por WhatsApp para combinar data e hora.</p>
+        <a class="btn" href="https://wa.me/351936811130" target="_blank" rel="noopener">WhatsApp</a>
+        <p class="muted" style="margin-top:10px">Ou envia email: <a href="mailto:pedrovferreira2001@gmail.com">pedrovferreira2001@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contacto">
+    <div class="container">
+      <div class="card">
+        <h2>Em breve: i4 & BYD Seal (experiência passageiro)</h2>
+        <p class="muted">Sessões guiadas para sentires a potência e conforto, com explicação completa. Pedido por mensagem.</p>
+      </div>
+      <p style="margin-top:14px">© <span id="y"></span> Test Drive EV — Lisboa/Oeiras</p>
+    </div>
+  </footer>
+
+  <a class="btn floating-cta" href="#reserva" aria-label="Reservar agora">Reservar</a>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+    // Smooth scroll for in-page anchors
+    document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+      const id=a.getAttribute('href').slice(1);
+      const el=document.getElementById(id);
+      if(el){e.preventDefault();el.scrollIntoView({behavior:'smooth',block:'start'});}
+    }));
+  </script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+
+</body>
+</html>
